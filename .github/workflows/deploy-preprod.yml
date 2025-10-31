@@ -1,0 +1,28 @@
+name: Deploy to Preproduction
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy to gh-pages (preproduction)
+        uses: JamesIves/github-pages-deploy-action@v4.4.0
+        with:
+          branch: gh-pages
+          folder: '.'
+          clean: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Done
+        run: echo "Deploy a preproducción completado (rama gh-pages)"

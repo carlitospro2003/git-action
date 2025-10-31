@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo Preproducción - Sitio Estático</title>
+    <style>
+      body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height:1.6; padding:2rem; background:#f7f9fc; color:#102a43 }
+      header { background:#fff; border-radius:8px; padding:1.25rem; box-shadow:0 6px 18px rgba(16,42,67,0.06); }
+      .badge { display:inline-block; padding:0.2rem 0.5rem; background:#e6f0ff; color:#0047b3; border-radius:6px; font-weight:600 }
+      footer { margin-top:2rem; color:#486581; font-size:0.9rem }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Demo: Entrega continua a Preproducción</h1>
+      <p class="badge">Entorno: preproducción (simulado)</p>
+      <p>Este es un ejemplo mínimo de artefacto estático que se despliega automáticamente con GitHub Actions hacia la rama <code>gh-pages</code>, simulando un servidor de preproducción.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>¿Qué mostrar en la presentación?</h2>
+        <ul>
+          <li>Empujar un cambio a la rama <code>main</code>.</li>
+          <li>Ver la ejecución del workflow en GitHub Actions.</li>
+          <li>Mostrar el resultado accesible (GitHub Pages / URL de preproducción).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pequeño cambio de ejemplo</h2>
+        <p id="version">Versión de demostración: 1.0.0</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Creado para la materia: Gestión del Proceso de Desarrollo de Software — Liberación y despliegue continuo</p>
+    </footer>
+  </body>
+</html>
